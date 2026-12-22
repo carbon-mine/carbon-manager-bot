@@ -1,0 +1,9 @@
+node_modules/
+*.min.*
+*.bundle.*
+._*
+*bootstrap*
+*vendor*
+*.md
+*.txt
+package-lock.json

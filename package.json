@@ -1,0 +1,28 @@
+{
+    "name": "carbon-manager-bot",
+    "version": "1.0.0",
+    "main": "index.ts",
+    "type": "module",
+    "license": "Apache",
+    "engines": {
+        "node": ">=18.17.0"
+    },
+    "scripts": {
+        "start": "tsx index.ts",
+        "dev": "tsx --watch index.ts",
+        "typecheck": "tsc --noEmit",
+        "format": "prettier --write .",
+        "format:check": "prettier --check ."
+    },
+    "dependencies": {
+        "discord.js": "^14.7.1",
+        "dotenv": "^16.0.3",
+        "mongoose": "^8.19.1"
+    },
+    "devDependencies": {
+        "@types/node": "^22.15.3",
+        "prettier": "^3.8.1",
+        "tsx": "^4.21.0",
+        "typescript": "^5.9.3"
+    }
+}

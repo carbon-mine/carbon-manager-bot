@@ -1,0 +1,44 @@
+{
+    "compilerOptions": {
+        "lib": ["ESNext"],
+        "target": "ESNext",
+        "module": "ESNext",
+        "moduleDetection": "force",
+        "jsx": "react-jsx",
+        "allowJs": true,
+        "checkJs": false,
+
+        "moduleResolution": "bundler",
+        "allowImportingTsExtensions": true,
+        "verbatimModuleSyntax": false,
+        "noEmit": true,
+        "noEmitOnError": true,
+
+        "strict": true,
+        "skipLibCheck": true,
+        "noFallthroughCasesInSwitch": true,
+        "noUncheckedIndexedAccess": true,
+        "noImplicitOverride": true,
+
+        "noUnusedLocals": true,
+        "noUnusedParameters": true,
+        "noPropertyAccessFromIndexSignature": true,
+        "noImplicitAny": true,
+        "noImplicitThis": true,
+        "noImplicitReturns": true,
+
+        "emitDecoratorMetadata": true,
+        "experimentalDecorators": true,
+
+        "baseUrl": ".",
+        "paths": {}
+    },
+    "include": [
+        "index.ts",
+        "types.ts",
+        "Handlers/**/*.ts",
+        "Functions/**/*.ts",
+        "Commands/**/*.ts",
+        "Events/Core/**/*.ts"
+    ]
+}
